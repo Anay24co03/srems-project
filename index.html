@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SREMS - Smart Real Estate Management System</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css"></head>
+<body>
+        <!-- Loader -->
+<div class="loader-wrapper"
+     id="loader">
+
+    <div class="loader"></div>
+
+</div>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background:#0f172a;">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                SREMS
+            </a>
+<li class="nav-item ms-lg-3">
+
+    <button class="theme-toggle-btn"
+            onclick="toggleTheme()">
+
+        <i class="fa-solid fa-moon"></i>
+
+    </button>
+
+</li>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="properties.php">
+                            Properties
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="buyer-dashboard.php"
+   class="btn btn-custom w-100 py-3">
+
+   Login
+
+</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+
+    <!-- Premium Hero Section Start -->
+<section class="premium-hero">
+
+    <div class="hero-overlay">
+
+        <div class="container">
+
+            <div class="row align-items-center min-vh-100">
+
+                <div class="col-lg-7">
+
+                    <span class="hero-tag">
+                        Premium Real Estate Platform
+                    </span>
+
+                    <h1 class="hero-title mt-4">
+
+                        Find Your Perfect Dream Property
+
+                    </h1>
+
+                    <p class="hero-description mt-4">
+
+                        Discover luxury villas, apartments and premium homes
+                        with our smart real estate management platform.
+
+                    </p>
+
+
+                    <!-- Buttons -->
+                    <div class="d-flex flex-wrap gap-3 mt-5">
+
+                        <a href="properties.php"
+                           class="btn btn-custom px-5 py-3">
+
+                            Explore Properties
+
+                        </a>
+
+                        <a href="#about"
+                           class="btn hero-outline-btn px-5 py-3">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- Hero Search -->
+                    <div class="hero-search-box mt-5">
+
+                        <div class="row g-3">
+
+                            <div class="col-lg-4">
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="Location">
+
+                            </div>
+
+                            <div class="col-lg-4">
+
+                                <select class="form-select form-select-lg">
+
+                                    <option>Property Type</option>
+                                    <option>Villa</option>
+                                    <option>Apartment</option>
+                                    <option>House</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-lg-4">
+
+                                <button class="btn btn-custom w-100 h-100">
+
+                                    Search Property
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Premium Hero Section End -->
+    
+    <!-- Featured Properties Start -->
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="section-title text-center">
+                Featured Properties
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Property Card -->
+                <div class="col-md-4">
+
+                    <div class="card-custom">
+
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop"
+                             class="img-fluid"
+                             alt="Property">
+
+                        <div class="p-4">
+
+                            <h5 class="fw-bold">
+                                Luxury Villa
+                            </h5>
+
+                            <p class="text-secondary mb-2">
+                                Goa, India
+                            </p>
+
+                            <h4 class="text-warning fw-bold">
+                                ₹1.2 Cr
+                            </h4>
+
+                            <a href="properties-detail.html?id=1"
+   class="btn btn-custom">
+
+    View Details
+
+</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Property Card End -->
+
+
+
+                <!-- Property Card -->
+                <div class="col-md-4">
+
+                    <div class="card-custom">
+
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"
+                             class="img-fluid"
+                             alt="Property">
+
+                        <div class="p-4">
+
+                            <h5 class="fw-bold">
+                                Modern Apartment
+                            </h5>
+
+                            <p class="text-secondary mb-2">
+                                Mumbai, India
+                            </p>
+
+                            <h4 class="text-warning fw-bold">
+                                ₹85 Lakh
+                            </h4>
+
+                            <a href="properties-detail.html?id=2"
+
+   class="btn btn-custom">
+
+    View Details
+
+</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Property Card End -->
+
+
+
+                <!-- Property Card -->
+                <div class="col-md-4">
+
+                    <div class="card-custom">
+
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200&auto=format&fit=crop"
+                             class="img-fluid"
+                             alt="Property">
+
+                        <div class="p-4">
+
+                            <h5 class="fw-bold">
+                                Premium House
+                            </h5>
+
+                            <p class="text-secondary mb-2">
+                                Pune, India
+                            </p>
+
+                            <h4 class="text-warning fw-bold">
+                                ₹95 Lakh
+                            </h4>
+
+                            <a href="properties-detail.html?id=3"
+   class="btn btn-custom">
+
+    View Details
+
+</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Property Card End -->
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Featured Properties End -->
+
+    <!-- Services Section Start -->
+<section class="py-5">
+
+    <div class="container">
+
+        <h2 class="section-title text-center">
+            Our Services
+        </h2>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4">
+
+                <div class="card-custom text-center p-4">
+
+                    <i class="fa-solid fa-house fa-3x text-warning mb-4"></i>
+
+                    <h4 class="fw-bold">
+                        Buy Property
+                    </h4>
+
+                    <p class="text-secondary">
+                        Explore premium residential and commercial properties easily.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card-custom text-center p-4">
+
+                    <i class="fa-solid fa-building fa-3x text-warning mb-4"></i>
+
+                    <h4 class="fw-bold">
+                        Sell Property
+                    </h4>
+
+                    <p class="text-secondary">
+                        List your properties and reach verified buyers quickly.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card-custom text-center p-4">
+
+                    <i class="fa-solid fa-chart-line fa-3x text-warning mb-4"></i>
+
+                    <h4 class="fw-bold">
+                        Property Management
+                    </h4>
+
+                    <p class="text-secondary">
+                        Manage listings, users and property records efficiently.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Services Section End -->
+    <!-- Stats Section Start -->
+<section class="py-5 text-white" style="background:#0f172a;">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+              <h1 class="fw-bold text-warning counter"
+    data-target="500">
+
+    0
+
+</h1>
+                <p>Properties Listed</p>
+            </div>
+
+            <div class="col-md-3">
+               <h1 class="fw-bold text-warning counter"
+    data-target="300">
+
+    0
+
+</h1>
+                <p>Happy Clients</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1 class="fw-bold text-warning counter"
+    data-target="50">
+
+    0
+
+</h1>
+                <p>Verified Sellers</p>
+            </div>
+
+            <div class="col-md-3">
+               <h1 class="fw-bold text-warning counter"
+    data-target="24">
+
+    0
+
+</h1>
+                <p>Support</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Stats Section End -->
+ <!-- About Section -->
+<section class="py-5" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Image -->
+            <div class="col-lg-6">
+
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1400&auto=format&fit=crop"
+                     class="img-fluid rounded-4 shadow"
+                     alt="About">
+
+            </div>
+
+
+
+            <!-- Content -->
+            <div class="col-lg-6">
+
+                <span class="badge bg-warning text-dark px-3 py-2 mb-3">
+                    About SREMS
+                </span>
+
+                <h2 class="fw-bold mb-4">
+
+                    Smart Real Estate Management System
+
+                </h2>
+
+                <p class="text-secondary lh-lg">
+
+                    SREMS is a modern property management platform
+                    designed to simplify buying, selling and managing
+                    real estate properties through a smart digital system.
+
+                </p>
+
+                <p class="text-secondary lh-lg">
+
+                    The platform provides advanced property search,
+                    analytics dashboards, seller management,
+                    property comparison and user-friendly interaction.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Contact Section -->
+<section class="py-5 contact-section" id="contact">
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold" style="color: #0f172a;">
+                Contact Us
+            </h2>
+
+            <p class="text-secondary">
+
+                Get in touch with our real estate team.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="row g-4">
+
+            <!-- Contact Info -->
+            <div class="col-lg-5">
+
+                <div class="contact-card h-100">
+
+                    <h4 class="fw-bold mb-4">
+                        Contact Information
+                    </h4>
+
+                    <p class="mb-4">
+                        <i class="fa-solid fa-location-dot me-2 text-warning"></i>
+                        Goa, India
+                    </p>
+
+                    <p class="mb-4">
+                        <i class="fa-solid fa-envelope me-2 text-warning"></i>
+                        srems@gmail.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone me-2 text-warning"></i>
+                        +91 9876543210
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Form -->
+            <div class="col-lg-7">
+
+                <div class="contact-card">
+
+                    <form>
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="Your Name">
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <input type="email"
+                                       class="form-control form-control-lg"
+                                       placeholder="Your Email">
+
+                            </div>
+
+                            <div class="col-12">
+
+                                <textarea class="form-control"
+                                          rows="6"
+                                          placeholder="Your Message"></textarea>
+
+                            </div>
+
+                            <div class="col-12">
+
+                                <button class="btn btn-custom px-5 py-3">
+
+                                    Send Message
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    <<!-- Premium Footer Start -->
+<footer class="premium-footer">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Brand -->
+            <div class="col-lg-4">
+
+                <h2 class="footer-logo">
+                    SREMS
+                </h2>
+
+                <p class="footer-text mt-4">
+
+                    Smart Real Estate Management System
+                    designed for buying, selling and managing
+                    properties efficiently.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- Quick Links -->
+            <div class="col-lg-2">
+
+                <h5 class="footer-title">
+                    Quick Links
+                </h5>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="properties.php">Properties</a>
+                    </li>
+
+                    <li>
+                        <a href="login.php">Login</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Services -->
+            <div class="col-lg-3">
+
+                <h5 class="footer-title">
+                    Services
+                </h5>
+
+                <ul class="footer-links">
+
+                    <li>
+                        Property Listing
+                    </li>
+
+                    <li>
+                        Property Management
+                    </li>
+
+                    <li>
+                        Smart Search
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Contact -->
+            <div class="col-lg-3">
+
+                <h5 class="footer-title">
+                    Contact
+                </h5>
+
+                <p class="footer-text">
+                    Goa, India
+                </p>
+
+                <p class="footer-text">
+                    srems@gmail.com
+                </p>
+
+
+
+                <!-- Social Icons -->
+                <div class="social-icons mt-4">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <hr class="footer-divider">
+
+        <div class="text-center">
+
+            <p class="mb-0 footer-copy">
+
+                © 2026 SREMS. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- Premium Footer End -->
+    <!-- Footer End -->
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+function toggleTheme(){
+
+    document.body.classList.toggle("dark-mode");
+
+}
+
+</script>
+<script>
+
+/* ================= COUNTER ================= */
+
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+
+    counter.innerText = '0';
+
+    const updateCounter = () => {
+
+        const target = +counter.getAttribute('data-target');
+
+        const current = +counter.innerText;
+
+        const increment = target / 100;
+
+        if(current < target){
+
+            counter.innerText = `${Math.ceil(current + increment)}`;
+
+            setTimeout(updateCounter, 20);
+
+        }else{
+
+            counter.innerText = target + '+';
+
+        }
+
+    };
+
+    updateCounter();
+
+});
+
+</script>
+<script>
+
+/* ================= LOADER ================= */
+
+window.addEventListener("load", () => {
+
+    const loader = document.getElementById("loader");
+
+    loader.classList.add("loader-hidden");
+
+});
+
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

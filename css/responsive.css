@@ -1,0 +1,55 @@
+@media(max-width:992px){
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    .dashboard-wrapper{
+        flex-direction:column;
+    }
+
+    .dashboard-main{
+        padding:20px;
+    }
+
+    .property-main-image{
+        height:300px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-title{
+        font-size:1.7rem;
+    }
+
+    .dashboard-topbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .login-form-container{
+        padding:20px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:2.5rem;
+    }
+
+    .hero-description{
+        font-size:1rem;
+    }
+
+    .hero-search-box{
+        padding:20px;
+    }
+
+}
